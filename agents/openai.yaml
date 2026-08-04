@@ -1,0 +1,7 @@
+interface:
+  display_name: "审计报告数据采集"
+  short_description: "抽取审计报告主表、附注及资产折旧摊销多维明细并统一存储"
+  default_prompt: "Use $audit-report-data-collection to extract audit-report financial statements and notes into the fixed centralized XLSX, expand fixed-asset, intangible-asset, and right-of-use-asset multidimensional depreciation/amortization tables into rows when requested, link all tables by a composite report key, check the original report file MD5 before appending, and block same-MD5 re-collection until the user explicitly confirms deleting the prior report and all linked detail rows."
+
+policy:
+  allow_implicit_invocation: true
